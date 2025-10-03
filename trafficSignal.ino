@@ -1,6 +1,6 @@
 int Ledg = 13;
 int Ledy = 8;
-int Ledr = 1;
+int Ledr = 12;
 void setup()
 {
   pinMode(Ledg, OUTPUT);
